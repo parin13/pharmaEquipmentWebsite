@@ -3,11 +3,11 @@ import Image from 'next/image'
 
 export default function Header() {
   const navLinks = [
-    { label: 'Services', href: '#services' },
-    { label: 'Equipment', href: '#equipment' },
+    { label: 'Services', href: '/#services' },
+    { label: 'Equipment', href: '/#equipment' },
     { label: 'About', href: '/about' },
-    { label: 'Clients', href: '#clients' },
-    { label: 'Contact', href: '#contact' },
+    { label: 'Clients', href: '/#clients' },
+    { label: 'Contact', href: '/#contact' },
   ]
 
   return (
@@ -16,7 +16,7 @@ export default function Header() {
         <div className="flex justify-between items-center h-16">
           {/* Logo */}
           <div className="flex-shrink-0">
-            <a href="#" className="flex items-center gap-3 hover:opacity-90 transition-opacity">
+            <a href="/" className="flex items-center gap-3 hover:opacity-90 transition-opacity">
               <Image
                 src="/images/main-logo.png"
                 alt="Nepal Pharma Supply Logo"
@@ -46,7 +46,7 @@ export default function Header() {
           </nav>
 
           {/* CTA Button */}
-          <a href="#contact" className="hidden md:block">
+          <a href="/#contact" className="hidden md:block">
             <Button className="bg-primary hover:bg-primary/90">Get In Touch</Button>
           </a>
         </div>
