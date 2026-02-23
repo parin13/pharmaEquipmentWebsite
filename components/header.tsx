@@ -5,7 +5,7 @@ export default function Header() {
   const navLinks = [
     { label: 'Services', href: '#services' },
     { label: 'Equipment', href: '#equipment' },
-    { label: 'About', href: '#leadership' },
+    { label: 'About', href: '/about' },
     { label: 'Clients', href: '#clients' },
     { label: 'Contact', href: '#contact' },
   ]
